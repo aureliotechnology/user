@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - '3300:3000'
+    environment:
+      - NODE_ENV=production
+      - ENV=${ENV}
+    # sem "command:" -> usa o CMD do Dockerfile (node dist/main.js)
+
+  # Uncomment the following lines if you want to add a database service
+  # db:
+  #   image: postgres
+  #   ports:
+  #     - '5432:5432'
+  #   environment:
+  #     POSTGRES_USER: user
+  #     POSTGRES_PASSWORD: password
+  #     POSTGRES_DB: health_db
+  #   volumes:
+  #     - db_data:/var/lib/postgresql/data
+
+# volumes:
+#   db_data:

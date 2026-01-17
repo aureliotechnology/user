@@ -1,0 +1,4 @@
+// filepath: /Users/aureliomoreira/Nest/trinks-integration/.eslintignore
+node_modules
+dist
+coverage
